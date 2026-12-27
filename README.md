@@ -15,6 +15,7 @@ GY-521 MPU-6050 | Accelerometer and gyroscope. Gives the internal pendulum's ang
 1S LiPo, 3.7 V, ~500 mAh with protection board and JST lead | Power supply
 TP4056 USB charge module, protected version w/ 6 pads (B+/B−/OUT+/OUT−) | Charges the battery over USB and cuts power if the cell is over-discharged or shorted
 HT7833 3.3V regulator module | Powers the controller from the LiPo
+MT3608 boost converter module | Steps the LiPo up to 5 V so the SG90 gets its full torque and speed
 SG90 micro servo | Tilts the pendulum sideways to steer
 Perfboard & female headers | Carrier board and allows the modules to plug in so you can swap them without desoldering
 

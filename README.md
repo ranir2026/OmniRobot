@@ -3,6 +3,7 @@ A wheel-less, palm-sized rolling sphere robot, inspired by the Omnidroid from _T
 ## Overview
 ### Author
 ### System Architecture
+![Block diagram: power, signal and mechanical links between the modules](docs/images/block-diagram.png)
 ### Constraints
 ## Parts
 ### Electronics

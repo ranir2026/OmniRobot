@@ -12,7 +12,7 @@ ESP32-WROOM-32 | Main controller. Reads the IMU, drives the motors and servos, a
 2x N20 gear motor, 100:1, 6V | Drives one side of the shell and acts as the axle the pendulum hangs from.
 DRV8833 dual H-bridge module | Turns the controller's PWM signals into motor current
 GY-521 MPU-6050 | Accelerometer and gyroscope. Gives the internal pendulum's angle and angular rate to the controller.
-1S LiPo, 3.7 V, ~500 mAh with protection board and JST lead | Power supply
+1S LiPo, 3.7 V, ~500 mAh, rated ≥ 3 A continuous (≥ 6C), JST lead | Power supply. The high rating keeps motor and servo current peaks from sagging the voltage
 TP4056 USB charge module, protected version w/ 6 pads (B+/B−/OUT+/OUT−) | Charges the battery over USB and cuts power if the cell is over-discharged or shorted
 HT7833 3.3V regulator module | Powers the controller from the LiPo
 MT3608 boost converter module | Steps the LiPo up to 5 V so the SG90 gets its full torque and speed
